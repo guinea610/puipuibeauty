@@ -1,0 +1,438 @@
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PuiPui Beauty | 天竺鼠軟萌美妝</title>
+    <style>
+        /* --- 基礎全域設定與色彩變數 --- */
+        :root {
+            --primary-bg: #FDFBF7;       /* 溫柔米黃色 (60%) */
+            --card-bg: #FFFFFF;          /* 奶油白 */
+            --text-main: #5C4033;        /* 焦糖栗子棕 (文字與主要按鈕) */
+            --accent-pink: #FFB7B2;      /* 蜜桃粉 (點綴色/天竺鼠小鼻子) */
+            --accent-pink-hover: #FFA49E;
+            --nav-bg: rgba(253, 251, 247, 0.95);
+            --border-radius: 24px;       /* 圓滾滾的大圓角 */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-box-sizing: border-box;
+            font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+            color: var(--text-main);
+        }
+
+        html {
+            scroll-behavior: smooth; /* 平滑滾動核心 */
+        }
+
+        body {
+            background-color: var(--primary-bg);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* 共通按鈕樣式 */
+        .btn-primary {
+            background-color: var(--text-main);
+            color: var(--primary-bg);
+            border: none;
+            padding: 12px 28px;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(92, 64, 51, 0.15);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(92, 64, 51, 0.25);
+        }
+
+        /* --- 1. 頂部固定導航欄 (Sticky Navbar) --- */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--nav-bg);
+            border-bottom: 2px solid rgba(92, 64, 51, 0.05);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+
+        .nav-logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-logo::before {
+            content: '🐹'; /* 天竺鼠小圖標 */
+            font-size: 1.8rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            padding: 8px 16px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            background-color: var(--accent-pink);
+            color: white;
+        }
+
+        /* 漢堡選單按鈕（手機版專用） */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: var(--text-main);
+            border-radius: 3px;
+            transition: 0.3s;
+        }
+
+        /* 頁面區塊通用間距 */
+        section {
+            padding: 100px 8% 60px 8%;
+            min-height: auto;
+        }
+
+        /* --- 2. 網頁區塊結構 --- */
+        
+        /* 區塊 A：主視覺橫幅 (Hero Section) */
+        #lips {
+            padding: 0;
+            margin-top: 70px; /* 避開固定導航欄 */
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.15)), url('https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_1.png') center/cover no-repeat; 
+            /* 備註：此處滿版無倒角，您可以替換成含有上下天竺鼠探頭的設計圖 */
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* 模擬上下探頭的天竺鼠裝飾飾條 (示意) */
+        #lips::before, #lips::after {
+            content: '🐹 🐹 🐹 🐹';
+            position: absolute;
+            width: 100%;
+            text-align: center;
+            font-size: 2rem;
+            letter-spacing: 20px;
+            z-index: 2;
+        }
+        #lips::before { top: 15px; }
+        #lips::after { bottom: 15px; }
+
+        .hero-content h1 {
+            color: #FFFFFF;
+            font-size: 3.5rem;
+            text-shadow: 2px 2px 10px rgba(9C, 64, 51, 0.6);
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* 區塊 B：毛絨絨腮紅系列 */
+        .series-blush {
+            display: flex;
+            align-items: center;
+            gap: 5%;
+            background-color: var(--card-bg);
+            margin: 40px 8%;
+            padding: 50px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px rgba(92, 64, 51, 0.05);
+        }
+
+        .series-img-wrap {
+            flex: 1;
+        }
+        .series-img-wrap img {
+            border-radius: var(--border-radius);
+            width: 100%;
+            object-fit: cover;
+            aspect-ratio: 1/1;
+        }
+
+        .series-info {
+            flex: 1;
+        }
+
+        .tag-pink {
+            display: inline-block;
+            background-color: var(--accent-pink);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .series-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .series-info p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #7A5C4E;
+        }
+
+        /* 區塊 C：嫩嘟嘟護唇膏系列 */
+        .series-lipbalm {
+            text-align: center;
+            background-color: rgba(255, 183, 178, 0.1); /* 淡淡蜜桃粉底色 */
+            margin: 40px 8%;
+            padding: 60px 50px;
+            border-radius: var(--border-radius);
+        }
+
+        .lipbalm-img-center {
+            max-width: 500px;
+            margin: 0 auto 30px auto;
+        }
+
+        .lipbalm-img-center img {
+            border-radius: var(--border-radius);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+        }
+
+        /* 區塊 D：熱銷商品網格 (Bestsellers Section) */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .bestseller-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* 四列網格 */
+            gap: 25px;
+        }
+
+        .product-card {
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 8px 20px rgba(92, 64, 51, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            border-radius: calc(var(--border-radius) - 8px);
+            margin-bottom: 15px;
+            width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+        }
+
+        .product-name {
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .product-stars {
+            color: #FFD166; /* 星星金黃色 */
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        .product-price {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 15px;
+        }
+
+        .btn-cart {
+            background-color: var(--accent-pink);
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: var(--border-radius);
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-cart:hover {
+            background-color: var(--accent-pink-hover);
+        }
+
+        /* 區塊 E：品牌故事與資訊/認識我們 (About Section) */
+        .about-container {
+            display: flex;
+            align-items: center;
+            gap: 5%;
+            background-color: var(--card-bg);
+            padding: 50px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px rgba(92, 64, 51, 0.05);
+        }
+
+        .about-img {
+            flex: 1;
+        }
+
+        .about-img img {
+            border-radius: var(--border-radius);
+            width: 100%;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .about-item {
+            margin-bottom: 25px;
+            position: relative;
+            padding-left: 35px;
+        }
+
+        /* 使用天竺鼠愛吃的草當作清單符號 */
+        .about-item::before {
+            content: '🌱';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 1.2rem;
+        }
+
+        .about-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+        }
+
+        /* 頁尾 */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--text-main);
+            color: var(--primary-bg);
+            font-size: 0.9rem;
+        }
+
+        /* --- 3. 行動裝置響應式排版 (Mobile View) --- */
+        @media (max-width: 992px) {
+            /* 導航欄簡化為漢堡選單 */
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                display: none; /* 預設隱藏 */
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: var(--nav-bg);
+                padding: 20px;
+                box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+                text-align: center;
+                gap: 15px;
+            }
+
+            /* 當點擊漢堡選單時透過 JS 切換 active 類別顯示 */
+            .nav-links.active {
+                display: flex;
+            }
+
+            /* 區塊 A：移動端垂直堆疊 */
+            #lips {
+                height: 60vh;
+            }
+            .hero-content h1 {
+                font-size: 2.2rem;
+                padding: 0 20px;
+            }
+
+            /* 區塊 B：完全垂直單欄排版 */
+            .series-blush {
+                flex-direction: column;
+                margin: 20px 4%;
+                padding: 30px 20px;
+            }
+
+            /* 區塊 C：微調縮放 */
+            .series-lipbalm {
+                margin: 20px 4%;
+                padding: 40px 20px;
+            }
+
+            /* 區塊 D：熱銷商品改為兩列排版 */
+            .bestseller-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            /* 區塊 E：完全垂直堆疊 */
+            .about-container {
+                flex-direction: column;
+                margin: 20px 4%;
+                padding: 30px 20px;
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            /* 超小螢幕時，熱銷商品改為單列排版 */
+            .bestseller-grid {
+                grid-template-columns: 1fr;
+            }
+        }
