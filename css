@@ -1,0 +1,154 @@
+</style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">PuiPui Beauty</div>
+        <button class="menu-toggle" id="mobile-menu" aria-label="切換選單">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#blush-section">毛絨絨系列</a></li>
+            <li><a href="#lipbalm-section">嫩嘟嘟系列</a></li>
+            <li><a href="#bestsellers">熱銷商品</a></li>
+            <li><a href="#about">關於我們</a></li>
+        </ul>
+    </nav>
+
+    <section id="lips">
+        <div class="hero-content">
+            <h1>想要跟天竺鼠一樣可愛嗎？</h1>
+        </div>
+    </section>
+
+    <section id="blush-section" style="padding-top: 80px; padding-bottom: 20px;">
+        <div class="series-blush">
+            <div class="series-img-wrap">
+                <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_2.png" alt="模特天竺鼠特寫">
+            </div>
+            <div class="series-info">
+                <span class="tag-pink">新品上市</span>
+                <h2>毛絨絨腮紅系列</h2>
+                <p>專為少女感打造的「天竺鼠澎澎毛絨絨腮紅」，自帶極致親膚的仿真毛絨粉撲。輕輕一拍，雙頰即刻呈現如同天竺鼠剛睡醒般的自然紅潤，粉質細緻不顯毛孔，給你整天的治癒好氣色！</p>
+                <button class="btn-primary">立即選購</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="lipbalm-section" style="padding-top: 40px; padding-bottom: 40px;">
+        <div class="series-lipbalm">
+            <span class="tag-pink" style="background-color: var(--text-main);">極致修護</span>
+            <h2 style="font-size: 2.5rem; margin: 10px 0 20px 0;">嫩嘟嘟護唇膏系列</h2>
+            <div class="lipbalm-img-center">
+                <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_3.png" alt="天竺鼠與唇膏合照">
+            </div>
+            <p style="max-width: 600px; margin: 0 auto 25px auto; color: #7A5C4E;">
+                蘊含天然植萃精華，一抹化開的奶油質地。就像天竺鼠粉嫩的小鼻子一樣，「嫩嘟嘟護唇膏」能深層滋潤乾裂雙唇，綻放讓人想咬一口的Q彈光澤。
+            </p>
+            <button class="btn-primary">探索更多色號</button>
+        </div>
+    </section>
+
+    <section id="bestsellers">
+        <h2 class="section-title">🐹 本季熱銷推薦 🐹</h2>
+        <div class="bestseller-grid">
+            
+            <div class="product-card">
+                <div>
+                    <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_4.png" alt="天竺鼠軟萌氣墊粉餅">
+                    <div class="product-name">天竺鼠軟萌氣墊粉餅</div>
+                    <div class="product-stars">★★★★★ (48)</div>
+                </div>
+                <div>
+                    <div class="product-price">$680</div>
+                    <button class="btn-cart">加入購物車</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_5.png" alt="澎澎毛絨絨腮紅 #蜜桃">
+                    <div class="product-name">澎澎毛絨絨腮紅 #蜜桃</div>
+                    <div class="product-stars">★★★★★ (52)</div>
+                </div>
+                <div>
+                    <div class="product-price">$420</div>
+                    <button class="btn-cart">加入購物車</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_6.png" alt="嫩嘟嘟修護唇膏 #草莓餅乾">
+                    <div class="product-name">嫩嘟嘟修護唇膏 #草莓</div>
+                    <div class="product-stars">★★★★☆ (39)</div>
+                </div>
+                <div>
+                    <div class="product-price">$350</div>
+                    <button class="btn-cart">加入購物車</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_7.png" alt="草食系全能眼影盤">
+                    <div class="product-name">草食系純淨全能眼影盤</div>
+                    <div class="product-stars">★★★★★ (61)</div>
+                </div>
+                <div>
+                    <div class="product-price">$790</div>
+                    <button class="btn-cart">加入購物車</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-container">
+            <div class="about-img">
+                <img src="https://raw.githubusercontent.com/guinea610/puipuibeauty/refs/heads/main/guinea_8.png" alt="可愛天竺鼠特寫">
+            </div>
+            <div class="about-content">
+                <span class="tag-pink">About PuiPui</span>
+                <h2 style="font-size: 2.3rem; margin-bottom: 15px;">認識我們</h2>
+                <p>我們相信，化妝不該是面具，而是一場讓心情變好的療癒儀式。PuiPui Beauty 以天竺鼠圓滾滾、無憂無慮的可愛形象為靈感，希望每位女孩在擦上彩妝的瞬間，都能獲得滿滿的治癒能量。</p>
+                
+                <ul class="about-list">
+                    <li class="about-item">
+                        <h3>我們的願景 (Mission)</h3>
+                        <p>傳遞溫暖、純素與無害的美麗。生活很辛苦，但看著鏡子裡軟萌的自己，今天又能元氣滿滿地出發！</p>
+                    </li>
+                    <li class="about-item">
+                        <h3>成分安全 (Ingredients)</h3>
+                        <p>堅持無動物實驗（Cruelty-Free），全品項通過低敏測試，添加天然植物性保濕成分，溫和呵護敏感肌膚，像照顧小天竺鼠一樣細心。</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 PuiPui Beauty 天竺鼠彩妝網頁版權所有。本網站圖片僅供排版示意。</p>
+    </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+
+        // 點擊漢堡選單切換開關
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // 點擊任何一個導航連結後，自動關閉選單（在手機版體驗較好）
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
